@@ -189,7 +189,7 @@
   }
 
   .btn-primary::before {
-    content: 'Explore Our Work';
+    content: '';
     position: absolute;
     inset: 0;
     background: linear-gradient(135deg, #8B00FF, #00F0FF);
